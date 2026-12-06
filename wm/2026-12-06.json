@@ -1,0 +1,64 @@
+{
+ "captured_at": "2026-12-06T20:01:57+00:00",
+ "models": {
+  "aifs_ens": {
+   "open_meteo": "ecmwf_aifs025",
+   "last_run_initialisation_time": 1796536800,
+   "last_run_availability_time": 1796566219,
+   "members": 51
+  },
+  "ifs_ens": {
+   "open_meteo": "ecmwf_ifs025",
+   "last_run_initialisation_time": 1796536800,
+   "last_run_availability_time": 1796568793,
+   "members": 51
+  },
+  "gefs": {
+   "open_meteo": "gfs025",
+   "last_run_initialisation_time": 1796558400,
+   "last_run_availability_time": 1796579507,
+   "members": 31
+  },
+  "icon_eps": {
+   "open_meteo": "icon_global",
+   "members": 40
+  },
+  "geps": {
+   "open_meteo": "gem_global",
+   "last_run_initialisation_time": 1796558400,
+   "last_run_availability_time": 1796581787,
+   "members": 21
+  },
+  "mogreps_g": {
+   "open_meteo": "ukmo_global_ensemble_20km",
+   "last_run_initialisation_time": 1796536800,
+   "last_run_availability_time": 1796570232,
+   "members": 18
+  }
+ },
+ "errors": {},
+ "file": "wm-2026-12-06.parquet",
+ "sha256": "12be9416d2dd02d9fbc97b06c12f8ce3a93b1edf5b0c0dbaeda1d9a3b75d09c6",
+ "rows": 773376,
+ "stations": [
+  "ATL",
+  "AUS",
+  "BOS",
+  "CHI",
+  "DAL",
+  "DC",
+  "DEN",
+  "LAX",
+  "LV",
+  "MIA",
+  "MIN",
+  "NOLA",
+  "NY",
+  "OKC",
+  "PHIL",
+  "PHX",
+  "SATX",
+  "SEA",
+  "SFO"
+ ]
+}
