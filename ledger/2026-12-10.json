@@ -1,0 +1,617 @@
+{
+ "captured_at": "2026-12-10T20:03:19+00:00",
+ "models": {
+  "aifs": "ecmwf_aifs025_single",
+  "ifs": "ecmwf_ifs025",
+  "gfs": "gfs_global",
+  "icon": "icon_global",
+  "nbm": "ncep_nbm_conus"
+ },
+ "rows": [
+  {
+   "station": "NY",
+   "day": "2026-12-11",
+   "aifs": 47.8,
+   "ifs": 46.0,
+   "gfs": 49.5,
+   "icon": 49.0,
+   "nbm": 48.7
+  },
+  {
+   "station": "CHI",
+   "day": "2026-12-11",
+   "aifs": 38.6,
+   "ifs": 39.6,
+   "gfs": 43.2,
+   "icon": 40.7,
+   "nbm": 42.0
+  },
+  {
+   "station": "MIA",
+   "day": "2026-12-11",
+   "aifs": 71.1,
+   "ifs": 70.2,
+   "gfs": 73.0,
+   "icon": 69.8,
+   "nbm": 70.1
+  },
+  {
+   "station": "AUS",
+   "day": "2026-12-11",
+   "aifs": 67.3,
+   "ifs": 66.1,
+   "gfs": 68.2,
+   "icon": 64.0,
+   "nbm": 65.9
+  },
+  {
+   "station": "LAX",
+   "day": "2026-12-11",
+   "aifs": 65.9,
+   "ifs": 68.6,
+   "gfs": 69.8,
+   "icon": 70.3,
+   "nbm": 70.3
+  },
+  {
+   "station": "DEN",
+   "day": "2026-12-11",
+   "aifs": 56.0,
+   "ifs": 54.9,
+   "gfs": 56.7,
+   "icon": 58.8,
+   "nbm": 56.4
+  },
+  {
+   "station": "PHIL",
+   "day": "2026-12-11",
+   "aifs": 48.2,
+   "ifs": 45.1,
+   "gfs": 47.3,
+   "icon": 49.5,
+   "nbm": 48.7
+  },
+  {
+   "station": "ATL",
+   "day": "2026-12-11",
+   "aifs": 49.4,
+   "ifs": 50.6,
+   "gfs": 52.8,
+   "icon": 50.5,
+   "nbm": 51.9
+  },
+  {
+   "station": "BOS",
+   "day": "2026-12-11",
+   "aifs": 43.4,
+   "ifs": 42.5,
+   "gfs": 46.1,
+   "icon": 45.5,
+   "nbm": 44.1
+  },
+  {
+   "station": "DAL",
+   "day": "2026-12-11",
+   "aifs": 66.7,
+   "ifs": 66.3,
+   "gfs": 66.9,
+   "icon": 67.6,
+   "nbm": 66.9
+  },
+  {
+   "station": "DC",
+   "day": "2026-12-11",
+   "aifs": 52.1,
+   "ifs": 50.4,
+   "gfs": 51.5,
+   "icon": 50.8,
+   "nbm": 51.2
+  },
+  {
+   "station": "LV",
+   "day": "2026-12-11",
+   "aifs": 59.2,
+   "ifs": 56.6,
+   "gfs": 57.4,
+   "icon": 58.5,
+   "nbm": 59.3
+  },
+  {
+   "station": "MIN",
+   "day": "2026-12-11",
+   "aifs": 41.9,
+   "ifs": 43.7,
+   "gfs": 46.3,
+   "icon": 44.8,
+   "nbm": 46.6
+  },
+  {
+   "station": "NOLA",
+   "day": "2026-12-11",
+   "aifs": 57.2,
+   "ifs": 58.9,
+   "gfs": 62.6,
+   "icon": 60.1,
+   "nbm": 59.3
+  },
+  {
+   "station": "OKC",
+   "day": "2026-12-11",
+   "aifs": 62.4,
+   "ifs": 60.5,
+   "gfs": 61.0,
+   "icon": 62.6,
+   "nbm": 62.8
+  },
+  {
+   "station": "PHX",
+   "day": "2026-12-11",
+   "aifs": 68.9,
+   "ifs": 71.0,
+   "gfs": 68.9,
+   "icon": 68.2,
+   "nbm": 70.5
+  },
+  {
+   "station": "SATX",
+   "day": "2026-12-11",
+   "aifs": 66.8,
+   "ifs": 62.7,
+   "gfs": 66.8,
+   "icon": 63.5,
+   "nbm": 64.9
+  },
+  {
+   "station": "SEA",
+   "day": "2026-12-11",
+   "aifs": 41.8,
+   "ifs": 44.3,
+   "gfs": 45.1,
+   "icon": 46.4,
+   "nbm": 44.8
+  },
+  {
+   "station": "SFO",
+   "day": "2026-12-11",
+   "aifs": 56.5,
+   "ifs": 55.7,
+   "gfs": 57.0,
+   "icon": 55.9,
+   "nbm": 55.0
+  }
+ ],
+ "isotherm": {
+  "url": "https://isotherm.onrender.com",
+  "health": {
+   "status": "ok",
+   "model_hash": "b200c51ce4ee",
+   "fit_before": "2026-06-29",
+   "model": "pool \u00b7 market+GFS",
+   "cities": [
+    "AUS",
+    "CHI",
+    "DEN",
+    "LAX",
+    "MIA",
+    "NY",
+    "PHIL"
+   ]
+  },
+  "rows": [
+   {
+    "station": "NY",
+    "day": "2026-12-11",
+    "fetched_at": "2026-12-10T20:03:22+00:00",
+    "response": {
+     "city": "NY",
+     "day": "2026-12-11",
+     "event": "KXHIGHNY-26DEC11",
+     "gfs_fcst": 50.0,
+     "gfs_runtime": "2026-12-10 12:00:00+00:00",
+     "disagreement": 0.00401,
+     "buckets": [
+      {
+       "ticker": "KXHIGHNY-26DEC11-T47",
+       "lo": null,
+       "hi": 46.5,
+       "p_forecast": 0.12080646086717256,
+       "p_model": 0.009812580882689863
+      },
+      {
+       "ticker": "KXHIGHNY-26DEC11-B47.5",
+       "lo": 46.5,
+       "hi": 48.5,
+       "p_forecast": 0.14893820296789861,
+       "p_model": 0.09274766641172805
+      },
+      {
+       "ticker": "KXHIGHNY-26DEC11-B49.5",
+       "lo": 48.5,
+       "hi": 50.5,
+       "p_forecast": 0.2078441840364832,
+       "p_model": 0.6664459215720074
+      },
+      {
+       "ticker": "KXHIGHNY-26DEC11-B51.5",
+       "lo": 50.5,
+       "hi": 52.5,
+       "p_forecast": 0.21428660384380743,
+       "p_model": 0.2170870601393845
+      },
+      {
+       "ticker": "KXHIGHNY-26DEC11-B53.5",
+       "lo": 52.5,
+       "hi": 54.5,
+       "p_forecast": 0.16322280140577727,
+       "p_model": 0.010720552406888533
+      },
+      {
+       "ticker": "KXHIGHNY-26DEC11-T54",
+       "lo": 54.5,
+       "hi": null,
+       "p_forecast": 0.14490174687886093,
+       "p_model": 0.0031862185873015444
+      }
+     ]
+    }
+   },
+   {
+    "station": "CHI",
+    "day": "2026-12-11",
+    "fetched_at": "2026-12-10T20:03:24+00:00",
+    "response": {
+     "city": "CHI",
+     "day": "2026-12-11",
+     "event": "KXHIGHCHI-26DEC11",
+     "gfs_fcst": 46.0,
+     "gfs_runtime": "2026-12-10 12:00:00+00:00",
+     "disagreement": 0.00469,
+     "buckets": [
+      {
+       "ticker": "KXHIGHCHI-26DEC11-T41",
+       "lo": null,
+       "hi": 40.5,
+       "p_forecast": 0.06961663316162933,
+       "p_model": 0.009616701085050047
+      },
+      {
+       "ticker": "KXHIGHCHI-26DEC11-B41.5",
+       "lo": 40.5,
+       "hi": 42.5,
+       "p_forecast": 0.09774961096368365,
+       "p_model": 0.32594335343355185
+      },
+      {
+       "ticker": "KXHIGHCHI-26DEC11-B43.5",
+       "lo": 42.5,
+       "hi": 44.5,
+       "p_forecast": 0.15877325341343101,
+       "p_model": 0.6234759789415496
+      },
+      {
+       "ticker": "KXHIGHCHI-26DEC11-B45.5",
+       "lo": 44.5,
+       "hi": 46.5,
+       "p_forecast": 0.19914785559978015,
+       "p_model": 0.03250399695031414
+      },
+      {
+       "ticker": "KXHIGHCHI-26DEC11-B47.5",
+       "lo": 46.5,
+       "hi": 48.5,
+       "p_forecast": 0.19289672861239449,
+       "p_model": 0.003994435321041721
+      },
+      {
+       "ticker": "KXHIGHCHI-26DEC11-T48",
+       "lo": 48.5,
+       "hi": null,
+       "p_forecast": 0.28181591824908137,
+       "p_model": 0.004465534268492725
+      }
+     ]
+    }
+   },
+   {
+    "station": "MIA",
+    "day": "2026-12-11",
+    "fetched_at": "2026-12-10T20:03:27+00:00",
+    "response": {
+     "city": "MIA",
+     "day": "2026-12-11",
+     "event": "KXHIGHMIA-26DEC11",
+     "gfs_fcst": 72.0,
+     "gfs_runtime": "2026-12-10 12:00:00+00:00",
+     "disagreement": 0.0134,
+     "buckets": [
+      {
+       "ticker": "KXHIGHMIA-26DEC11-T67",
+       "lo": null,
+       "hi": 66.5,
+       "p_forecast": 0.0027656036395457867,
+       "p_model": 0.0009176278153558682
+      },
+      {
+       "ticker": "KXHIGHMIA-26DEC11-B67.5",
+       "lo": 66.5,
+       "hi": 68.5,
+       "p_forecast": 0.03106907240606423,
+       "p_model": 0.006072220224825039
+      },
+      {
+       "ticker": "KXHIGHMIA-26DEC11-B69.5",
+       "lo": 68.5,
+       "hi": 70.5,
+       "p_forecast": 0.15558026689463395,
+       "p_model": 0.12765541874370326
+      },
+      {
+       "ticker": "KXHIGHMIA-26DEC11-B71.5",
+       "lo": 70.5,
+       "hi": 72.5,
+       "p_forecast": 0.33733150601754747,
+       "p_model": 0.7031973202728162
+      },
+      {
+       "ticker": "KXHIGHMIA-26DEC11-B73.5",
+       "lo": 72.5,
+       "hi": 74.5,
+       "p_forecast": 0.3180198414943244,
+       "p_model": 0.15241175998216913
+      },
+      {
+       "ticker": "KXHIGHMIA-26DEC11-T74",
+       "lo": 74.5,
+       "hi": null,
+       "p_forecast": 0.15523370954788418,
+       "p_model": 0.009745652961130462
+      }
+     ]
+    }
+   },
+   {
+    "station": "AUS",
+    "day": "2026-12-11",
+    "fetched_at": "2026-12-10T20:03:29+00:00",
+    "response": {
+     "city": "AUS",
+     "day": "2026-12-11",
+     "event": "KXHIGHAUS-26DEC11",
+     "gfs_fcst": 71.0,
+     "gfs_runtime": "2026-12-10 12:00:00+00:00",
+     "disagreement": 0.00287,
+     "buckets": [
+      {
+       "ticker": "KXHIGHAUS-26DEC11-T67",
+       "lo": null,
+       "hi": 66.5,
+       "p_forecast": 0.12757825973757336,
+       "p_model": 0.029270649098053027
+      },
+      {
+       "ticker": "KXHIGHAUS-26DEC11-B67.5",
+       "lo": 66.5,
+       "hi": 68.5,
+       "p_forecast": 0.13136374014926533,
+       "p_model": 0.35961414732299335
+      },
+      {
+       "ticker": "KXHIGHAUS-26DEC11-B69.5",
+       "lo": 68.5,
+       "hi": 70.5,
+       "p_forecast": 0.17934745692908682,
+       "p_model": 0.5545476437716599
+      },
+      {
+       "ticker": "KXHIGHAUS-26DEC11-B71.5",
+       "lo": 70.5,
+       "hi": 72.5,
+       "p_forecast": 0.19327345866456097,
+       "p_model": 0.04848678612494588
+      },
+      {
+       "ticker": "KXHIGHAUS-26DEC11-B73.5",
+       "lo": 72.5,
+       "hi": 74.5,
+       "p_forecast": 0.16440320216604065,
+       "p_model": 0.003912124655617696
+      },
+      {
+       "ticker": "KXHIGHAUS-26DEC11-T74",
+       "lo": 74.5,
+       "hi": null,
+       "p_forecast": 0.20403388235347286,
+       "p_model": 0.004168649026730093
+      }
+     ]
+    }
+   },
+   {
+    "station": "LAX",
+    "day": "2026-12-11",
+    "fetched_at": "2026-12-10T20:03:32+00:00",
+    "response": {
+     "city": "LAX",
+     "day": "2026-12-11",
+     "event": "KXHIGHLAX-26DEC11",
+     "gfs_fcst": 73.0,
+     "gfs_runtime": "2026-12-10 12:00:00+00:00",
+     "disagreement": 0.00456,
+     "buckets": [
+      {
+       "ticker": "KXHIGHLAX-26DEC11-T69",
+       "lo": null,
+       "hi": 68.5,
+       "p_forecast": 0.06914223727564218,
+       "p_model": 0.009338516231018255
+      },
+      {
+       "ticker": "KXHIGHLAX-26DEC11-B69.5",
+       "lo": 68.5,
+       "hi": 70.5,
+       "p_forecast": 0.11502722483376425,
+       "p_model": 0.35229240531023964
+      },
+      {
+       "ticker": "KXHIGHLAX-26DEC11-B71.5",
+       "lo": 70.5,
+       "hi": 72.5,
+       "p_forecast": 0.19146428437903829,
+       "p_model": 0.5300462423951632
+      },
+      {
+       "ticker": "KXHIGHLAX-26DEC11-B73.5",
+       "lo": 72.5,
+       "hi": 74.5,
+       "p_forecast": 0.22911268968521825,
+       "p_model": 0.0961789541056166
+      },
+      {
+       "ticker": "KXHIGHLAX-26DEC11-B75.5",
+       "lo": 74.5,
+       "hi": 76.5,
+       "p_forecast": 0.19711053012376856,
+       "p_model": 0.008226393838815772
+      },
+      {
+       "ticker": "KXHIGHLAX-26DEC11-T76",
+       "lo": 76.5,
+       "hi": null,
+       "p_forecast": 0.19814303370256847,
+       "p_model": 0.003917488119146714
+      }
+     ]
+    }
+   },
+   {
+    "station": "DEN",
+    "day": "2026-12-11",
+    "fetched_at": "2026-12-10T20:03:34+00:00",
+    "response": {
+     "city": "DEN",
+     "day": "2026-12-11",
+     "event": "KXHIGHDEN-26DEC11",
+     "gfs_fcst": 57.0,
+     "gfs_runtime": "2026-12-10 12:00:00+00:00",
+     "disagreement": 0.00034,
+     "buckets": [
+      {
+       "ticker": "KXHIGHDEN-26DEC11-T55",
+       "lo": null,
+       "hi": 54.5,
+       "p_forecast": 0.29317030527616345,
+       "p_model": 0.004598937593378044
+      },
+      {
+       "ticker": "KXHIGHDEN-26DEC11-B55.5",
+       "lo": 54.5,
+       "hi": 56.5,
+       "p_forecast": 0.16435760573112945,
+       "p_model": 0.021798386457306612
+      },
+      {
+       "ticker": "KXHIGHDEN-26DEC11-B57.5",
+       "lo": 56.5,
+       "hi": 58.5,
+       "p_forecast": 0.17208159055027944,
+       "p_model": 0.09249864629388399
+      },
+      {
+       "ticker": "KXHIGHDEN-26DEC11-B59.5",
+       "lo": 58.5,
+       "hi": 60.5,
+       "p_forecast": 0.1492366670360854,
+       "p_model": 0.17080719815948248
+      },
+      {
+       "ticker": "KXHIGHDEN-26DEC11-B61.5",
+       "lo": 60.5,
+       "hi": 62.5,
+       "p_forecast": 0.10720365757897932,
+       "p_model": 0.28615111407347044
+      },
+      {
+       "ticker": "KXHIGHDEN-26DEC11-T62",
+       "lo": 62.5,
+       "hi": null,
+       "p_forecast": 0.11395017382736294,
+       "p_model": 0.42414571742247836
+      }
+     ]
+    }
+   },
+   {
+    "station": "PHIL",
+    "day": "2026-12-11",
+    "fetched_at": "2026-12-10T20:03:37+00:00",
+    "response": {
+     "city": "PHIL",
+     "day": "2026-12-11",
+     "event": "KXHIGHPHIL-26DEC11",
+     "gfs_fcst": 49.0,
+     "gfs_runtime": "2026-12-10 12:00:00+00:00",
+     "disagreement": 0.00358,
+     "buckets": [
+      {
+       "ticker": "KXHIGHPHIL-26DEC11-T47",
+       "lo": null,
+       "hi": 46.5,
+       "p_forecast": 0.21876527062969647,
+       "p_model": 0.012150367232599423
+      },
+      {
+       "ticker": "KXHIGHPHIL-26DEC11-B47.5",
+       "lo": 46.5,
+       "hi": 48.5,
+       "p_forecast": 0.18956230587122175,
+       "p_model": 0.04693510470421381
+      },
+      {
+       "ticker": "KXHIGHPHIL-26DEC11-B49.5",
+       "lo": 48.5,
+       "hi": 50.5,
+       "p_forecast": 0.2144073544931302,
+       "p_model": 0.6370464756751205
+      },
+      {
+       "ticker": "KXHIGHPHIL-26DEC11-B51.5",
+       "lo": 50.5,
+       "hi": 52.5,
+       "p_forecast": 0.1815958105247253,
+       "p_model": 0.2910197559282757
+      },
+      {
+       "ticker": "KXHIGHPHIL-26DEC11-B53.5",
+       "lo": 52.5,
+       "hi": 54.5,
+       "p_forecast": 0.11516882203318057,
+       "p_model": 0.010061090997541954
+      },
+      {
+       "ticker": "KXHIGHPHIL-26DEC11-T54",
+       "lo": 54.5,
+       "hi": null,
+       "p_forecast": 0.08050043644804572,
+       "p_model": 0.002787205462248538
+      }
+     ]
+    }
+   }
+  ],
+  "health_after": {
+   "status": "ok",
+   "model_hash": "b200c51ce4ee",
+   "fit_before": "2026-06-29",
+   "model": "pool \u00b7 market+GFS",
+   "cities": [
+    "AUS",
+    "CHI",
+    "DEN",
+    "LAX",
+    "MIA",
+    "NY",
+    "PHIL"
+   ]
+  }
+ }
+}
