@@ -1,0 +1,190 @@
+{
+ "captured_at": "2026-12-18T20:03:01+00:00",
+ "models": {
+  "aifs": "ecmwf_aifs025_single",
+  "ifs": "ecmwf_ifs025",
+  "gfs": "gfs_global",
+  "icon": "icon_global",
+  "nbm": "ncep_nbm_conus"
+ },
+ "rows": [
+  {
+   "station": "NY",
+   "day": "2026-12-19",
+   "aifs": 39.0,
+   "ifs": 37.5,
+   "gfs": 39.8,
+   "icon": 40.7,
+   "nbm": 40.6
+  },
+  {
+   "station": "CHI",
+   "day": "2026-12-19",
+   "aifs": 40.2,
+   "ifs": 38.1,
+   "gfs": 35.0,
+   "icon": 37.1,
+   "nbm": 37.9
+  },
+  {
+   "station": "MIA",
+   "day": "2026-12-19",
+   "aifs": 72.9,
+   "ifs": 70.8,
+   "gfs": 73.3,
+   "icon": 70.2,
+   "nbm": 71.0
+  },
+  {
+   "station": "AUS",
+   "day": "2026-12-19",
+   "aifs": 60.0,
+   "ifs": 60.5,
+   "gfs": 64.7,
+   "icon": 64.6,
+   "nbm": 63.2
+  },
+  {
+   "station": "LAX",
+   "day": "2026-12-19",
+   "aifs": 70.0,
+   "ifs": 75.2,
+   "gfs": 74.5,
+   "icon": 76.6,
+   "nbm": 76.7
+  },
+  {
+   "station": "DEN",
+   "day": "2026-12-19",
+   "aifs": 55.6,
+   "ifs": 56.6,
+   "gfs": 56.6,
+   "icon": 58.7,
+   "nbm": 58.5
+  },
+  {
+   "station": "PHIL",
+   "day": "2026-12-19",
+   "aifs": 40.4,
+   "ifs": 39.6,
+   "gfs": 41.6,
+   "icon": 40.9,
+   "nbm": 40.2
+  },
+  {
+   "station": "ATL",
+   "day": "2026-12-19",
+   "aifs": 43.9,
+   "ifs": 44.7,
+   "gfs": 48.5,
+   "icon": 46.8,
+   "nbm": 45.4
+  },
+  {
+   "station": "BOS",
+   "day": "2026-12-19",
+   "aifs": 40.1,
+   "ifs": 38.9,
+   "gfs": 39.8,
+   "icon": 39.1,
+   "nbm": 40.0
+  },
+  {
+   "station": "DAL",
+   "day": "2026-12-19",
+   "aifs": 58.1,
+   "ifs": 58.0,
+   "gfs": 60.6,
+   "icon": 58.8,
+   "nbm": 60.1
+  },
+  {
+   "station": "DC",
+   "day": "2026-12-19",
+   "aifs": 41.2,
+   "ifs": 41.3,
+   "gfs": 43.1,
+   "icon": 41.4,
+   "nbm": 42.1
+  },
+  {
+   "station": "LV",
+   "day": "2026-12-19",
+   "aifs": 65.1,
+   "ifs": 63.7,
+   "gfs": 62.5,
+   "icon": 63.3,
+   "nbm": 64.2
+  },
+  {
+   "station": "MIN",
+   "day": "2026-12-19",
+   "aifs": 42.0,
+   "ifs": 41.3,
+   "gfs": 39.1,
+   "icon": 39.0,
+   "nbm": 40.7
+  },
+  {
+   "station": "NOLA",
+   "day": "2026-12-19",
+   "aifs": 52.3,
+   "ifs": 52.9,
+   "gfs": 54.3,
+   "icon": 54.4,
+   "nbm": 54.4
+  },
+  {
+   "station": "OKC",
+   "day": "2026-12-19",
+   "aifs": 56.2,
+   "ifs": 55.4,
+   "gfs": 56.2,
+   "icon": 56.5,
+   "nbm": 57.2
+  },
+  {
+   "station": "PHX",
+   "day": "2026-12-19",
+   "aifs": 72.9,
+   "ifs": 71.8,
+   "gfs": 69.7,
+   "icon": 70.5,
+   "nbm": 72.1
+  },
+  {
+   "station": "SATX",
+   "day": "2026-12-19",
+   "aifs": 59.9,
+   "ifs": 60.6,
+   "gfs": 62.5,
+   "icon": 64.0,
+   "nbm": 63.3
+  },
+  {
+   "station": "SEA",
+   "day": "2026-12-19",
+   "aifs": 42.2,
+   "ifs": 42.0,
+   "gfs": 43.3,
+   "icon": 44.7,
+   "nbm": 43.2
+  },
+  {
+   "station": "SFO",
+   "day": "2026-12-19",
+   "aifs": 61.0,
+   "ifs": 60.9,
+   "gfs": 62.3,
+   "icon": 64.5,
+   "nbm": 62.0
+  }
+ ],
+ "isotherm": {
+  "url": "https://isotherm.onrender.com",
+  "health": {
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  "rows": []
+ }
+}
